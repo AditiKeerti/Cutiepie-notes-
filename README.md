@@ -1,4 +1,4 @@
-Pinkie Notes
+# 🎀 Pinkie Notes
 
 A cute pink notes app with stickers, highlights and ready-made templates. Works in any browser and can be added to your phone's home screen.
 
@@ -20,4 +20,4 @@ A cute pink notes app with stickers, highlights and ready-made templates. Works 
 Open the link in Chrome, tap the menu (⋮), then **Add to Home screen**.
 
 ## License
-MIT. Free to use and change.# Cutiepie-notes-
+MIT. Free to use and change.
